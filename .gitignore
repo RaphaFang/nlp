@@ -1,0 +1,57 @@
+# ===== macOS =====
+.DS_Store
+._*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 虛擬環境 =====
+.venv/
+venv/
+env/
+.conda/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== 金鑰 / 環境變數 =====
+.env
+.env.*
+!.env.example
+
+# ===== 編輯器 =====
+.vscode/
+.idea/
+
+# ===== 模型與訓練產物（體積大、可重新產生）=====
+checkpoints/
+outputs/
+runs/
+wandb/
+lightning_logs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# ===== 檢索索引 / 向量快取（可重新產生）=====
+*.faiss
+*.index
+*.npy
+*.npz
+cache/
+.cache/
+
+# ===== Excel 暫存檔 =====
+~$*.xlsx
+
+# ===== graphify 輸出 =====
+graphify-out/
+
+# 注意：DATA/ 刻意「不」忽略，原始資料直接進版控
